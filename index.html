@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthcare Volunteer Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Care<span>Connect</span></div>
+    <p>Small acts of kindness can make a big difference.</p>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <span class="tag">VOLUNTEER WITH US</span>
+      <h1>Healthcare Volunteer Registration</h1>
+      <p>Join our volunteer community and help support patients, families, and healthcare teams.</p>
+    </section>
+
+    <form id="volunteerForm" novalidate>
+      <h2>Personal information</h2>
+      <div class="form-grid">
+        <div class="field">
+          <label for="fullName">Full name <span>*</span></label>
+          <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+          <small class="error" id="nameError"></small>
+        </div>
+        <div class="field">
+          <label for="email">Email address <span>*</span></label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+          <small class="error" id="emailError"></small>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number <span>*</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="10-digit phone number" maxlength="10" required>
+          <small class="error" id="phoneError"></small>
+        </div>
+        <div class="field">
+          <label for="age">Age <span>*</span></label>
+          <input type="number" id="age" name="age" min="13" max="100" placeholder="Your age" required>
+          <small class="hint">Applicants under 18 may need parent/guardian permission.</small>
+          <small class="error" id="ageError"></small>
+        </div>
+        <div class="field full">
+          <label for="city">City / Location <span>*</span></label>
+          <input type="text" id="city" name="city" placeholder="Enter your city" required>
+          <small class="error" id="cityError"></small>
+        </div>
+      </div>
+
+      <hr>
+      <h2>Volunteer preferences</h2>
+      <div class="form-grid">
+        <div class="field">
+          <label for="area">Preferred volunteering area <span>*</span></label>
+          <select id="area" name="area" required>
+            <option value="">Select an area</option>
+            <option>Patient support and companionship</option>
+            <option>Community health awareness</option>
+            <option>Event and camp assistance</option>
+            <option>Administration and data entry</option>
+            <option>Fundraising and outreach</option>
+            <option>Other</option>
+          </select>
+          <small class="error" id="areaError"></small>
+        </div>
+        <div class="field">
+          <label for="availability">Availability <span>*</span></label>
+          <select id="availability" name="availability" required>
+            <option value="">Select availability</option>
+            <option>Weekdays</option>
+            <option>Weekends</option>
+            <option>Both weekdays and weekends</option>
+            <option>Flexible</option>
+          </select>
+          <small class="error" id="availabilityError"></small>
+        </div>
+        <div class="field full">
+          <label>Skills or interests</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="skills" value="Communication"> Communication</label>
+            <label><input type="checkbox" name="skills" value="Event coordination"> Event coordination</label>
+            <label><input type="checkbox" name="skills" value="Technology"> Technology</label>
+            <label><input type="checkbox" name="skills" value="Teaching"> Teaching</label>
+            <label><input type="checkbox" name="skills" value="Creative work"> Creative work</label>
+          </div>
+        </div>
+        <div class="field full">
+          <label for="motivation">Why would you like to volunteer?</label>
+          <textarea id="motivation" name="motivation" rows="4" placeholder="Tell us briefly about your interest (optional)"></textarea>
+        </div>
+      </div>
+
+      <div class="consent">
+        <label><input type="checkbox" id="consent" required> I confirm that the information provided is correct and agree to be contacted about volunteering. <span>*</span></label>
+        <small class="error" id="consentError"></small>
+      </div>
+      <button type="submit">Submit Registration <span aria-hidden="true">→</span></button>
+      <p class="required-note">* Required fields</p>
+      <div id="successMessage" class="success-message" role="status" aria-live="polite"></div>
+    </form>
+    <p class="footer-note">Your details are used only for this demo registration. This form does not send or store information on a server.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
